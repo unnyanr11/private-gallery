@@ -1,0 +1,6 @@
+{
+  "name": "Private Gallery",
+  "description": "My Personal Self-Hosted Photo Backup & Gallery",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pillow
+watchdog
+python-multipart
+websockets
+aiofiles
+pydantic
